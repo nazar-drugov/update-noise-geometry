@@ -1,0 +1,17 @@
+# Environment for `sft_openweight/` (Qwen2.5 / Qwen3 / Llama-2 SFT).
+# Python 3.11, verified with CUDA 12.8. Pinned to the versions the reported runs used.
+#
+# Install torch FIRST with the build matching your cluster's CUDA, e.g.:
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+# then `pip install -r requirements-openweight.txt`.
+#
+# Separate from requirements-1p2b.txt for two reasons: this stack needs flash-attn (which must be
+# built against the installed torch), and it uses HuggingFace models under FSDP2 rather than ibm-fms.
+torch==2.11.0
+flash-attn==2.8.3
+transformers==5.10.2
+tokenizers==0.22.2
+datasets==4.8.5
+tensorboard==2.20.0
+numpy==2.4.4
+matplotlib==3.10.9

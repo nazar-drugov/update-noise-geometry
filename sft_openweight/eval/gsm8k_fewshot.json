@@ -1,0 +1,34 @@
+{
+  "seed": 0,
+  "n_shots": 5,
+  "source": "openai/gsm8k:main:train",
+  "indices": [
+    2015,
+    2300,
+    3818,
+    4758,
+    6353
+  ],
+  "shots": [
+    {
+      "question": "Mark got a 5% raise at his job.  Before the raise, he earned 40 dollars per hour.  He works 8 hours per day for 5 days per week.  His old bills used to be 600 dollars a week but he decided to add a hundred dollar a week personal trainer.  How much does he have leftover a week?",
+      "answer": "After the raise he earns 40*1.05=<<40*1.05=42>>42 dollars an hour\nHe works 8 hours per day so earns 42*8=<<8*42=336>>336 per day\nHe works 5 days per week so he earns 336*5=<<336*5=1680>>1680 a week\nHis expenses after adding the personal trainer are 600+100=<<600+100=700>>700 a week\nSo he has 1680-700=<<1680-700=980>>980 left over\n#### 980"
+    },
+    {
+      "question": "Josh works 8 hours a day, 5 days a week, 4 weeks a month. Carl is an intern and works 2 hours less than Josh every day. Josh gets $9 an hour and Carl, half that. How much does the company pay for the 2 together in one month?",
+      "answer": "Josh works 8 hours/day * 5 days/week * 4 weeks/month = <<8*5*4=160>>160 hours a month.\nHe earns 160 hours/month * $9/month = $<<160*9=1440>>1440 per month.\nCarl works less because he is an intern: 6 hours/day * 5 days/week * 4 weeks/month = <<6*5*4=120>>120 hours per month.\nCarl earns 120 hours * $4.5/hour = $<<120*4.5=540>>540 per month.\nThe company pays for the 2 together: $1440 + $540 = $<<1440+540=1980>>1980.\n#### 1980"
+    },
+    {
+      "question": "There were 672 balloons that were either green, blue, yellow, or red. They were divided into equal groups and then Anya took half of the yellow ones home. How many balloons did Anya take home?",
+      "answer": "672/4 = <<672/4=168>>168 balloons\n168 * (1/2) = <<168*(1/2)=84>>84 balloons\nAnya took 84 balloons home.\n#### 84"
+    },
+    {
+      "question": "At a school, 40% of the students receive a free lunch. These lunches are paid for by making sure the price paid by the paying students is enough to cover everyone's meal. If it costs $210 to feed 50 students, how much do the paying students pay for lunch?",
+      "answer": "60% of the students pay for the lunch because 100 - 40 = <<100-40=60>>60\n30 students pay for lunch because 50 x .6 = <<50*.6=30>>30\nThese students pay $7 for their lunch because 210 / 30 =<<210/30=7>>7\n#### 7"
+    },
+    {
+      "question": "An eagle can fly 15 miles per hour; a falcon can fly 46 miles per hour; a pelican can fly 33 miles per hour; a hummingbird can fly 30 miles per hour. If the eagle, the falcon, the pelican, and the hummingbird flew for 2 hours straight, how many miles in total did the birds fly?",
+      "answer": "An eagle can fly 15 x 2 = <<15*2=30>>30 miles for 2 hours.\nA falcon can fly 46 x 2 = <<46*2=92>>92 miles for 2 hours.\nA pelican can fly 33 x 2 = <<33*2=66>>66 miles for 2 hours.\nA hummingbird can fly 30 x 2 = <<30*2=60>>60 miles for 2 hours.\nTherefore, the birds flew a total of 30 + 92 + 66 + 60 = <<30+92+66+60=248>>248 miles for 2 hours.\n#### 248"
+    }
+  ]
+}

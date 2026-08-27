@@ -1,0 +1,17 @@
+# Environment for `pretrain/` and `sft_1p2b/` (our 1.2B Llama-3 models).
+# Python 3.11, verified with CUDA 12.8. Pinned to the versions the reported runs used.
+#
+# Install torch FIRST with the build matching your cluster's CUDA, e.g.:
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+# (swap cu128 for your CUDA tag), then `pip install -r requirements-1p2b.txt` for the rest.
+#
+# ibm-fms provides the LLaMA implementation `pretrain/model.py` builds on, and the `generate()`
+# used by the 1.2B eval harness. It is what makes this env distinct from the open-weight one.
+torch==2.11.0
+ibm-fms==1.11.0
+datasets==4.8.5
+transformers==5.10.2
+tokenizers==0.22.2
+tensorboard==2.20.0
+numpy==2.4.4
+matplotlib==3.10.9
