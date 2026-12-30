@@ -51,3 +51,12 @@ scripts check that `python`/`torchrun` is actually there and stop with a clear e
 
 Base model weights default to their HuggingFace hub ids (`Qwen/Qwen2.5-7B`,
 `meta-llama/Llama-2-7b-hf`). Override with `--model` or `TOKENIZER_ID` to use a local copy.
+
+
+## Update noise geometry research
+
+This branch contains the research plan and experiment decisions for the AdamW and Muon update-noise comparison.
+
+- [Research plan](PLAN.md)
+- [Decision log](DECISIONS.md)
+- [Research notes and project context](agents_context/)
